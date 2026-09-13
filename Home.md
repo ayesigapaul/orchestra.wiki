@@ -28,7 +28,7 @@ wrong, so fix the page.
 
 | You want | Go to |
 | --- | --- |
-| The documentation, which Mintlify publishes from the same files | [`docs/`](https://github.com/ayesigapaul/orchestra/tree/main/docs) |
+| The published documentation | [orchestra-28364c7e.mintlify.site](https://orchestra-28364c7e.mintlify.site/section-index), built from [`docs/`](https://github.com/ayesigapaul/orchestra/tree/main/docs) |
 | The HTTP APIs, to try in Postman, Insomnia or Bruno | [`docs/30-protocol/openapi/`](https://github.com/ayesigapaul/orchestra/tree/main/docs/30-protocol/openapi) |
 | What is being worked on | [The project board](https://github.com/users/ayesigapaul/projects/1) |
 | What gates what | [Milestones](https://github.com/ayesigapaul/orchestra/milestones), defined in [`docs/70-delivery/milestones.md`](https://github.com/ayesigapaul/orchestra/blob/main/docs/70-delivery/milestones.md) |
